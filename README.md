@@ -1,23 +1,25 @@
-# Joesmiss.github.io — Personal Analytics Portfolio
+# Joseph Ogbenna — Data & BI Analyst Portfolio
 
-A responsive, dark-themed portfolio website for Joseph Ogbenna, Data Analyst & Business Intelligence Analyst.
+A responsive portfolio website hosted with GitHub Pages.
 
 ## Files
-- `index.html` — page structure and content
-- `style.css` — responsive dark visual design
-- `script.js` — mobile navigation, project filters, scroll reveals and active navigation
+- `index.html` — page content and project links
+- `style.css` — responsive visual design
+- `script.js` — navigation, project filters, reveal effects
 
-## Publish with GitHub Pages
-1. Upload these files to the root of the `Joesmiss.github.io` repository.
-2. In the repository, open **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select the `main` branch and `/ (root)` folder, then save.
-5. Wait for GitHub Pages to publish the site at `https://joesmiss.github.io/`.
+## Publish updates
+1. Open `https://github.com/Joesmiss/Joesmiss.github.io`
+2. Upload and replace `index.html`, `style.css`, and `script.js` in the repository root.
+3. Commit the changes to the `main` branch.
+4. Wait for GitHub Pages to finish deploying.
+5. Visit `https://joesmiss.github.io/` and hard-refresh the page (`Ctrl + F5`).
 
-## Before public launch
-- Verify each project repository URL and project description.
-- Replace any project preview artwork with genuine screenshots from your own dashboards.
-- Add your confirmed LinkedIn URL and professional contact email.
-- Add the Python e-commerce and SQL projects after their repositories are ready.
+The NNPC NUIMS JV dashboard screenshots are loaded from the public project repository:
+- `operations_performance.jpg`
+- `cost_financial_performance.jpg`
 
-This is a static site; it does not collect or store visitor information.
+The PBIX download link points to the file in the project repository.
+
+## Notes
+- This is a static site and does not collect visitor information.
+- The NNPC project preview links to the repository and Power BI file; it does not embed a live Power BI report.
